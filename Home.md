@@ -20,7 +20,7 @@ then:
 
 then:
 
-`IdealCoin-Github`
+`cd IdealCoin-Github`
 
 then: 
 
