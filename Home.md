@@ -1,6 +1,6 @@
 Welcome to the IdealCoin-Github wiki!
 
-use the Terminal: ![](https://www.howtogeek.com/138281/the-htg-guide-to-getting-started-with-raspberry-pi/)
+use the Terminal: ![](https://www.howtogeek.com/wp-content/uploads/2016/10/img_580922a8e723b.png)
 
 copy paste all commands individually:
 
