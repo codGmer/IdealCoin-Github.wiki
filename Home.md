@@ -28,6 +28,10 @@ then:
 
 then:
 
+`cd ..; cd ..`
+
+then:
+
 `sudo qmake && sudo make`
 
 if all went correct you should now have a wallet in the folder called idealcash-qt.
