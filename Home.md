@@ -20,13 +20,13 @@ then:
 
 then:
 
-`chmod +x IdealCoin-Github`
-
-then:
-
 `cd IdealCoin-Github`
 
 then: 
+
+`cd src; cd leveldb; chmod +x build_detect_platform`
+
+then:
 
 `sudo qmake && sudo make`
 
