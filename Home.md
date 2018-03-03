@@ -20,6 +20,10 @@ then:
 
 then:
 
+`IdealCoin-Github`
+
+then: 
+
 `sudo qmake && sudo make`
 
 if all went correct you should now have a wallet in the folder called idealcash-qt.
