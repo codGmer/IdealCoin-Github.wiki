@@ -20,6 +20,10 @@ then:
 
 then:
 
+`chmod +x IdealCoin-Github`
+
+then:
+
 `cd IdealCoin-Github`
 
 then: 
