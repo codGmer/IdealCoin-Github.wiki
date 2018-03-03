@@ -1,5 +1,7 @@
 Welcome to the IdealCoin-Github wiki!
 
+use the Terminal: ![](https://www.howtogeek.com/138281/the-htg-guide-to-getting-started-with-raspberry-pi/)
+
 copy paste all commands individually:
 
 install these:
