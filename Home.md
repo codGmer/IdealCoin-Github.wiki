@@ -2,7 +2,7 @@ Welcome to the IdealCoin-Github wiki!
 
 use the Terminal: ![](https://www.howtogeek.com/wp-content/uploads/2016/10/img_580922a8e723b.png)
 
-copy paste all commands individually:
+copy paste all commands individually and press enter after pasting them:
 
 install these:
 
