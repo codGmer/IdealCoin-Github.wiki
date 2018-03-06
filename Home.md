@@ -1,6 +1,14 @@
-Welcome to the IdealCoin-Github wiki!
+Welcome to the IdealCoin-Github wiki! Edited by codGmer with easy instructions.
 
-use the Terminal: ![](https://www.howtogeek.com/wp-content/uploads/2016/10/img_580922a8e723b.png)
+
+***
+**Method 1. Easiest method without compiling.**
+
+***
+**Method 2. Harder method with compiling.**
+
+use the Terminal: 
+![](https://www.howtogeek.com/wp-content/uploads/2016/10/img_580922a8e723b.png)
 
 copy paste all commands individually and press enter after pasting them:
 
