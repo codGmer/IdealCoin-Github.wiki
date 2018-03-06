@@ -40,11 +40,18 @@ If you have an existing wallet.dat skip step .. .
 
 8. Left click view and left click on _Show Hidden_.
 
-![Left click view and left click on Show Hidden](https://imgur.com/691dc787-8551-4a5e-94ad-300aec6d9cb7)
+![Left click view and left click on Show Hidden](https://i.imgur.com/zePuITt.png)
 
 9. Scroll up and left click on the folder _.idealcash_.
 
 ![Scroll up and click on .idealcash](https://i.imgur.com/3Ye3xSB.jpg)
+
+10. Go to the browser, enter Idealcash url: [www.idealcash.io/downloads](www.idealcash.io/downloads)
+
+click on download config, click on the arrow at the bottom, then click _show in folder_.
+
+11. 
+![Go to the browser, enter idealcash url, click on download config, click on the arrow at the bottom then click show in folder](https://i.imgur.com/3U2NCmB.png)
 
 ***
 ## Method 2. Harder method with compiling.
