@@ -21,17 +21,17 @@ This is the GUI version guide, hook a monitor or tv to the Raspberry PI alongsid
 
 4. Right click the downloaded _idealcash-qt_ file and left click on _properties_.
 
-![Right click on the idealcash-qt file and press on properties](https://i.imgur.com/pYmnC4d.jpg)
+![Right click on the _idealcash-qt_ file and press on properties](https://i.imgur.com/pYmnC4d.jpg)
 
-5. Left Click on the tab permissions and left click the execute box.
+5. Left Click on the tab _Permissions_ and left click the execute box.
 
-![Click on the tab permissions and left click the execute box](https://i.imgur.com/4XPsAfZ.png)
+![Click on the tab _Permissions_ and left click the execute box](https://i.imgur.com/4XPsAfZ.png)
 
-6. Click on Execute, set it to _anyone_. click OK.
+6. Click on _Execute_, set it to _anyone_, left click OK.
 
 ![Click on Execute and click OK](https://i.imgur.com/DSAXnNT.png)
 
-7. Left click the file idealcash-qt and press _Execute_.
+7. Left click the file _idealcash-qt_ and press _Execute_.
 
 ![Left click the file idealcash-qt](https://i.imgur.com/6IhWaeJ.png)
 
@@ -52,19 +52,19 @@ Left click on the green button on the website called: _Wallet Config File Downlo
 
 ![Go to the browser, enter idealcash url, click on download config, click on the arrow at the bottom then click show in folder](https://i.imgur.com/3U2NCmB.png)
 
-11. Now _Downloads_ folder has opened, right mouse on IdealCashconf.zip and then left click on _Extract Here_.
+11. Now _Downloads_ folder has opened, right mouse on _IdealCashconf.zip_ and then left click on _Extract Here_.
 ![Open Downloads, right mouse on idealcashconf.zip and then Extract Here](https://i.imgur.com/6l9R2k1.jpg)
 
-12. Right click the new IdealCash.conf and left click _Copy_.
+12. Right click the new _IdealCash.conf_ and left click _Copy_.
 ![Right Click IdealCash.conf and press copy](https://i.imgur.com/lT6EIHe.jpg)
 
 13. Open _.idealcash_ folder again, right click in the white area, left click _Paste_.
 ![Open .idealcash folder again, right click in the white area and paste the config file.](https://i.imgur.com/bC8kCZD.jpg)
 
-14. Right click the new IdealCash.conf and left click _Rename_.
+14. Right click the new _IdealCash.conf_ and left click _Rename_.
 ![Right click IdealCash.conf and click rename](https://i.imgur.com/SCnQhsn.jpg)
 
-15. Rename the file to idealcash.conf and press _OK_.
+15. Rename the file to _idealcash.conf_ and press _OK_.
 ![Rename the file to idealcash.conf and press _OK_.](https://i.imgur.com/z8hFlPT.jpg)
 
 16. Go to the Windows pc and insert a usb stick, after that go to _explorer_, enter `%appdata%` in the path box and press enter.
