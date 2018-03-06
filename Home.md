@@ -15,7 +15,7 @@ This is the GUI version guide, hook a monitor or tv to the Raspberry PI alongsid
 
 ![Open this url and download the idealcash-qt](https://i.imgur.com/Qao7XXm.jpg)
 
-3. Left click the arrow on the downloaded file and left click _Show in folder_as shown here:
+3. Left click the arrow on the downloaded file and left click _Show in folder_ as shown here:
 
 ![Click The downloaded file](https://i.imgur.com/TG87bC6.jpg)
 
