@@ -7,10 +7,12 @@ Welcome to the IdealCoin-Github wiki! Edited by codGmer with easy instructions.
 ***
 **Method 2. Harder method with compiling.**
 
+This is only needed for people with some linux/terminal experience.
+
 use the Terminal: 
 ![](https://www.howtogeek.com/wp-content/uploads/2016/10/img_580922a8e723b.png)
 
-copy paste all commands individually and press enter after pasting them:
+copy paste all commands individually in the terminal window and press enter after pasting them:
 
 install these:
 
