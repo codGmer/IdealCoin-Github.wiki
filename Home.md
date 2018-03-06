@@ -14,36 +14,47 @@ use the Terminal:
 
 copy paste all commands individually in the terminal window and press enter after pasting them:
 
-install these:
+**Be sure to update the software, this can take a while:**
+
+# Run:
+`sudo apt-get update`
+
+# Then:
+`sudo apt-get upgrade`
+
+# Then:
+`sudo apt-get dist-upgrade`
+
+# After that is done install these:
 
 `sudo apt-get install qt5-default qt5-qmake qtbase5-dev-tools qttools5-dev-tools build-essential libboost-dev libboost-system-dev libboost-filesystem-dev libboost-program-options-dev libboost-thread-dev libssl1.0-dev libdb++-dev sudo apt-get install libqt4-dev libminiupnpc-dev`
 
-then:
+# Then:
 
 `mkdir idealcashwallet`
 
-then:
+# Then:
 
 `cd idealcashwallet`
 
-then:
+# Then:
 
 `git clone https://github.com/codGmer/IdealCoin-Github`
 
-then:
+# Then:
 
 `cd IdealCoin-Github`
 
-then: 
+# Then: 
 
 `cd src; cd leveldb; chmod +x build_detect_platform`
 
-then:
+# Then:
 
 `cd ..; cd ..`
 
-then:
+# Then run the compile command, this can take a couple of hours:
 
 `sudo qmake && sudo make`
 
-if all went correct you should now have a wallet in the folder called idealcash-qt.
+If all went correct you should now have a wallet in the **"IdealCoin-Github"** folder called idealcash-qt.
