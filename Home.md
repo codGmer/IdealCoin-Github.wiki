@@ -36,7 +36,7 @@ This is the GUI version guide, hook a monitor or tv to the Raspberry PI alongsid
 ![Left click the file idealcash-qt](https://i.imgur.com/6IhWaeJ.png)
 
 ### Now the wallet should open, close the wallet now as we need to import the config and the wallet.dat.
-If you have an existing wallet.dat skip step .. .
+If you don't have an existing IdealCash wallet skip step 16-20.
 
 8. Left click view and left click on _Show Hidden_.
 
