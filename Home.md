@@ -67,7 +67,14 @@ Left click on the green button _Wallet Config File Download_, left click on the 
 15. Rename the file to _idealcash.conf_
 ![Rename the file to idealcash.conf](https://i.imgur.com/z8hFlPT.jpg)
 
-16. 
+16. Go to the windows pc and insert a usb stick, after that go to My computer, enter `%appdata%` in the path box and press enter.
+![Go to the windows pc and insert a usb stick, after that go to My computer and enter `%appdata%` in the path box.](https://i.imgur.com/O3iZOsC.jpg)
+
+17. Right click _wallet.dat_, then copy to and left press the usb stick.
+![Right click wallet.dat, then copy to and left press the usb stick.](https://i.imgur.com/KMZrK52.jpg)
+
+18.
+
 
 ***
 ## Method 2. Harder method with compiling.
