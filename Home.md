@@ -27,7 +27,7 @@ This is the GUI version guide, hook a monitor or tv to the Raspberry PI alongsid
 
 ![Click on the tab permissions and left click the execute box](https://i.imgur.com/4XPsAfZ.png)
 
-6. Click on Execute and click OK.
+6. Click on Execute, set it to _anyone_. click OK.
 
 ![Click on Execute and click OK](https://i.imgur.com/DSAXnNT.png)
 
@@ -36,7 +36,7 @@ This is the GUI version guide, hook a monitor or tv to the Raspberry PI alongsid
 ![Left click the file idealcash-qt](https://i.imgur.com/6IhWaeJ.png)
 
 ### Now the wallet should open, close the wallet now as we need to import the config and the wallet.dat.
-If you don't have an existing IdealCash wallet skip step 16-20.
+### If you don't have an existing IdealCash wallet skip step 16-20.
 
 8. Left click view and left click on _Show Hidden_.
 
@@ -48,42 +48,44 @@ If you don't have an existing IdealCash wallet skip step 16-20.
 
 10. Go to the browser, enter IdealCash url: [www.idealcash.io/downloads](www.idealcash.io/downloads)
 
-Left click on the green button _Wallet Config File Download_, left click on the arrow at the bottom and then click _show in folder_.
+Left click on the green button on the website called: _Wallet Config File Download_, when finished downloading, left click on the arrow at the bottom and then click _show_ in folder.
 
 ![Go to the browser, enter idealcash url, click on download config, click on the arrow at the bottom then click show in folder](https://i.imgur.com/3U2NCmB.png)
 
-11. Open Downloads, right mouse on idealcashconf.zip and then Extract Here
+11. Now _Downloads_ folder has opened, right mouse on IdealCashconf.zip and then left click on _Extract Here_.
 ![Open Downloads, right mouse on idealcashconf.zip and then Extract Here](https://i.imgur.com/6l9R2k1.jpg)
 
-12. Right click the new _IdealCash.conf_ and press copy.
+12. Right click the new IdealCash.conf and left click _Copy_.
 ![Right Click IdealCash.conf and press copy](https://i.imgur.com/lT6EIHe.jpg)
 
 13. Open _.idealcash_ folder again, right click in the white area, left click _Paste_.
 ![Open .idealcash folder again, right click in the white area and paste the config file.](https://i.imgur.com/bC8kCZD.jpg)
 
-14. Right click _IdealCash.conf_ and click rename.
+14. Right click the new IdealCash.conf and left click _Rename_.
 ![Right click IdealCash.conf and click rename](https://i.imgur.com/SCnQhsn.jpg)
 
-15. Rename the file to _idealcash.conf_
-![Rename the file to idealcash.conf](https://i.imgur.com/z8hFlPT.jpg)
+15. Rename the file to idealcash.conf and press _OK_.
+![Rename the file to idealcash.conf and press _OK_.](https://i.imgur.com/z8hFlPT.jpg)
 
 16. Go to the Windows pc and insert a usb stick, after that go to _explorer_, enter `%appdata%` in the path box and press enter.
 ![Go to the windows pc and insert a usb stick, after that go to My computer and enter `%appdata%` in the path box.](https://i.imgur.com/O3iZOsC.jpg)
 ![demo](https://i.gyazo.com/0e00ff8b0415b7d94cff9bd006cd251a.gif)
 
-Left click the IdealCash wallet folder.
+16.5 Left click the _IdealCash_ folder in _AppData_.
 ![Click the Idealcash wallet folder](https://i.imgur.com/V6wcD4Z.png)
 
-17. Right click _wallet.dat_, then copy to and left press the usb stick.
+17. Right click wallet.dat, then _Copy to_ and left press the usb stick.
 ![Right click wallet.dat, then copy to and left press the usb stick.](https://i.gyazo.com/419071c2e37d6b011cf7edb675621dc8.gif)
 
-18. Go to the _.idealcash_ folder and paste the _wallet.dat_.
+18. Go back to the Raspberry, insert the usb stick, find the usb stick on the left, left click the usb stick.
 ![Go to the .idealcash folder and paste the wallet.dat](https://i.imgur.com/ANOpInx.jpg)
 
-19. Go back to the **Download** folder, right click idealcash-qt and click copy.
+18.5 Now right click the wallet.dat, left click _Copy_, go back to the folder called _.idealcash_, Right mouse click in the white area and left click _Paste_.
+
+19. Go back to the _Downloads folder_, right click _idealcash-qt_ and click _copy_.
 ![Go back to the **Download** folder, right click idealcash-qt and click copy.](https://i.imgur.com/l15JOzD.jpg)
 
-20. Left click on the _Desktop_ folder, right click in the folder and click paste.
+20. Left click on the _Desktop_ folder, right click in the folder and click _paste_.
 ![Left click on the desktop folder, right click in the folder and click paste](https://i.imgur.com/3664nyy.png)
 ***
 ## Method 2. Harder method with compiling.
