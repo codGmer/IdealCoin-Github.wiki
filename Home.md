@@ -46,7 +46,7 @@ If you don't have an existing IdealCash wallet skip step 16-20.
 
 ![Scroll up and click on .idealcash](https://i.imgur.com/3Ye3xSB.jpg)
 
-10. Go to the browser, enter Idealcash url: [www.idealcash.io/downloads](www.idealcash.io/downloads)
+10. Go to the browser, enter IdealCash url: [www.idealcash.io/downloads](www.idealcash.io/downloads)
 
 Left click on the green button _Wallet Config File Download_, left click on the arrow at the bottom and then click _show in folder_.
 
@@ -69,6 +69,7 @@ Left click on the green button _Wallet Config File Download_, left click on the 
 
 16. Go to the Windows pc and insert a usb stick, after that go to _explorer_, enter `%appdata%` in the path box and press enter.
 ![Go to the windows pc and insert a usb stick, after that go to My computer and enter `%appdata%` in the path box.](https://i.imgur.com/O3iZOsC.jpg)
+![demo](https://i.gyazo.com/0e00ff8b0415b7d94cff9bd006cd251a.gif)
 
 Left click the IdealCash wallet folder.
 ![Click the Idealcash wallet folder](https://i.imgur.com/V6wcD4Z.png)
