@@ -46,7 +46,7 @@ This is the GUI version guide, hook a monitor or tv to the Raspberry PI alongsid
 
 ![Scroll up and click on .idealcash](https://i.imgur.com/3Ye3xSB.jpg)
 
-10. Go to the browser, enter IdealCash url: [www.idealcash.io/downloads](www.idealcash.io/downloads)
+10. Go to the browser, enter IdealCash URL: [www.idealcash.io/downloads](www.idealcash.io/downloads)
 
 Left click on the green button on the website called: _Wallet Config File Download_, when finished downloading, left click on the arrow at the bottom and then click _show_ in folder.
 
