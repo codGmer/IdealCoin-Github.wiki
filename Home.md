@@ -1,60 +1,103 @@
-Welcome to the IdealCoin-Github wiki! Edited by codGmer with easy instructions.
+# Welcome to the IdealCoin-Github wiki! Edited by codGmer with easy instructions.
 
 
 ***
-**Method 1. Easiest method without compiling.**
+## Method 1. Easiest method without compiling.
+
+This is the GUI version guide, hook a monitor or tv to the Raspberry PI alongside a mouse and keyboard.
+
+### Go to the Raspberry PI, and open the webbrowser 
+
+1. Open this url on the browser:
+[https://github.com/codGmer/IdealCoin-Github/releases](https://github.com/codGmer/IdealCoin-Github/releases)
+
+2. Download the _idealcash-qt_ file, left click on the _idealcash-qt_.
+
+![Open this url and download the idealcash-qt](https://i.imgur.com/Qao7XXm.jpg)
+
+3. Left click the arrow on the downloaded file and left click _Show in folder_as shown here:
+
+![Click The downloaded file](https://i.imgur.com/TG87bC6.jpg)
+
+4. Right click the downloaded _idealcash-qt_ file and left click on _properties_.
+
+![Right click on the idealcash-qt file and press on properties](https://i.imgur.com/pYmnC4d.jpg)
+
+5. Left Click on the tab permissions and left click the execute box.
+
+![Click on the tab permissions and left click the execute box](https://i.imgur.com/4XPsAfZ.png)
+
+6. Click on Execute and click OK.
+
+![Click on Execute and click OK](https://i.imgur.com/DSAXnNT.png)
+
+7. Left click the file idealcash-qt and press _Execute_.
+
+![Left click the file idealcash-qt](https://i.imgur.com/6IhWaeJ.png)
+
+### Now the wallet should open, close the wallet now as we need to import the config and the wallet.dat.
+If you have an existing wallet.dat skip step .. .
+
+8. Left click view and left click on _Show Hidden_.
+
+![Left click view and left click on Show Hidden](https://imgur.com/691dc787-8551-4a5e-94ad-300aec6d9cb7)
+
+9. Scroll up and left click on the folder _.idealcash_.
+
+![Scroll up and click on .idealcash](https://i.imgur.com/3Ye3xSB.jpg)
 
 ***
-**Method 2. Harder method with compiling.**
+## Method 2. Harder method with compiling.
 
-This is only needed for people with some linux/terminal experience.
+**This is only needed for people with some linux/terminal experience.**
 
-use the Terminal: 
+**Use the Terminal:**
+
 ![](https://www.howtogeek.com/wp-content/uploads/2016/10/img_580922a8e723b.png)
 
-copy paste all commands individually in the terminal window and press enter after pasting them:
+_Copy paste all commands individually in the terminal window and press enter after pasting them._
 
-**Be sure to update the software, this can take a while:**
+Be sure to update the software, this can take a while:
 
-# Run:
+### Run:
 `sudo apt-get update`
 
-# Then:
+### Then:
 `sudo apt-get upgrade`
 
-# Then:
+### Then:
 `sudo apt-get dist-upgrade`
 
-# After that is done install these:
+## After that is done install these:
 
-`sudo apt-get install qt5-default qt5-qmake qtbase5-dev-tools qttools5-dev-tools build-essential libboost-dev libboost-system-dev libboost-filesystem-dev libboost-program-options-dev libboost-thread-dev libssl1.0-dev libdb++-dev sudo apt-get install libqt4-dev libminiupnpc-dev`
+`sudo apt-get install qt5-default qt5-qmake qtbase5-dev-tools qttools5-dev-tools build-essential libboost-dev libboost-system-dev libboost-filesystem-dev libboost-program-options-dev libboost-thread-dev libssl1.0-dev libdb++-dev libqt4-dev libminiupnpc-dev`
 
-# Then:
+### Then:
 
 `mkdir idealcashwallet`
 
-# Then:
+### Then:
 
 `cd idealcashwallet`
 
-# Then:
+### Then:
 
 `git clone https://github.com/codGmer/IdealCoin-Github`
 
-# Then:
+### Then:
 
 `cd IdealCoin-Github`
 
-# Then: 
+### Then:
 
 `cd src; cd leveldb; chmod +x build_detect_platform`
 
-# Then:
+### Then:
 
 `cd ..; cd ..`
 
-# Then run the compile command, this can take a couple of hours:
+## Then run the compile command, this can take a couple of hours:
 
 `sudo qmake && sudo make`
 
-If all went correct you should now have a wallet in the **"IdealCoin-Github"** folder called idealcash-qt.
+## If all went correct you should now have a wallet in the **"IdealCoin-Github"** folder called idealcash-qt.
