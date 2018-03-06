@@ -2,7 +2,7 @@
 
 
 ***
-## Method 1. Easiest method without compiling.
+## Method 1. Easy method without compiling.
 
 This is the GUI version guide, hook a monitor or tv to the Raspberry PI alongside a mouse and keyboard.
 
