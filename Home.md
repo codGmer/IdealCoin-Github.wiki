@@ -70,12 +70,20 @@ Left click on the green button _Wallet Config File Download_, left click on the 
 16. Go to the windows pc and insert a usb stick, after that go to My computer, enter `%appdata%` in the path box and press enter.
 ![Go to the windows pc and insert a usb stick, after that go to My computer and enter `%appdata%` in the path box.](https://i.imgur.com/O3iZOsC.jpg)
 
+Left click the IdealCash wallet folder.
+![Click the Idealcash wallet folder](https://i.imgur.com/V6wcD4Z.png)
+
 17. Right click _wallet.dat_, then copy to and left press the usb stick.
 ![Right click wallet.dat, then copy to and left press the usb stick.](https://i.imgur.com/KMZrK52.jpg)
 
-18.
+18. Go to the _.idealcash_ folder and paste the _wallet.dat_.
+![Go to the .idealcash folder and paste the wallet.dat](https://i.imgur.com/ANOpInx.jpg)
 
+19. Go back to the **Download** folder, right click idealcash-qt and click copy.
+![Go back to the **Download** folder, right click idealcash-qt and click copy.](https://i.imgur.com/l15JOzD.jpg)
 
+20. Left click on the _Desktop_ folder, right click in the folder and click paste.
+![Left click on the desktop folder, right click in the folder and click paste](https://i.imgur.com/3664nyy.png)
 ***
 ## Method 2. Harder method with compiling.
 
