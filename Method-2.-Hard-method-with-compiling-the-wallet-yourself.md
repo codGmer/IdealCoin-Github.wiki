@@ -1,5 +1,3 @@
-## Method 2. Hard method with compiling.
-
 **This is only needed for people with some linux/terminal experience.**
 
 **Use the Terminal:**
