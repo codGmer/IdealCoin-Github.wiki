@@ -75,7 +75,7 @@ Left click the IdealCash wallet folder.
 ![Click the Idealcash wallet folder](https://i.imgur.com/V6wcD4Z.png)
 
 17. Right click _wallet.dat_, then copy to and left press the usb stick.
-![Right click wallet.dat, then copy to and left press the usb stick.](https://i.imgur.com/KMZrK52.jpg)
+![Right click wallet.dat, then copy to and left press the usb stick.](https://i.gyazo.com/419071c2e37d6b011cf7edb675621dc8.gif)
 
 18. Go to the _.idealcash_ folder and paste the _wallet.dat_.
 ![Go to the .idealcash folder and paste the wallet.dat](https://i.imgur.com/ANOpInx.jpg)
