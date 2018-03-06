@@ -52,13 +52,13 @@ Left click on the green button _Wallet Config File Download_, left click on the 
 
 ![Go to the browser, enter idealcash url, click on download config, click on the arrow at the bottom then click show in folder](https://i.imgur.com/3U2NCmB.png)
 
-11. Open Downloads, right mouse on IdealCash.conf and then Extract Here
-![Open Downloads, right mouse on IdealCash.conf and then Extract Here](https://i.imgur.com/6l9R2k1.jpg)
+11. Open Downloads, right mouse on idealcashconf.zip and then Extract Here
+![Open Downloads, right mouse on idealcashconf.zip and then Extract Here](https://i.imgur.com/6l9R2k1.jpg)
 
-12. Right Click the new _IdealCash.conf_ and press copy.
+12. Right click the new _IdealCash.conf_ and press copy.
 ![Right Click IdealCash.conf and press copy](https://i.imgur.com/lT6EIHe.jpg)
 
-13. Open _.idealcash_ folder again, right click in the white area and paste the config file.
+13. Open _.idealcash_ folder again, right click in the white area, left click paste.
 ![Open .idealcash folder again, right click in the white area and paste the config file.](https://i.imgur.com/bC8kCZD.jpg)
 
 14. Right click _IdealCash.conf_ and click rename.
@@ -67,7 +67,7 @@ Left click on the green button _Wallet Config File Download_, left click on the 
 15. Rename the file to _idealcash.conf_
 ![Rename the file to idealcash.conf](https://i.imgur.com/z8hFlPT.jpg)
 
-16. Go to the windows pc and insert a usb stick, after that go to My computer, enter `%appdata%` in the path box and press enter.
+16. Go to the Windows pc and insert a usb stick, after that go to _explorer_, enter `%appdata%` in the path box and press enter.
 ![Go to the windows pc and insert a usb stick, after that go to My computer and enter `%appdata%` in the path box.](https://i.imgur.com/O3iZOsC.jpg)
 
 Left click the IdealCash wallet folder.
