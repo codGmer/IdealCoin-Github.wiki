@@ -82,4 +82,7 @@ Left click on the green button on the website called: _Wallet Config File Downlo
 
 20. Left click on the _Desktop_ folder, right click in the folder and click _paste_.
 ![Left click on the desktop folder, right click in the folder and click paste](https://i.imgur.com/3664nyy.png)
-***
+
+Now close all windows and go back to the desktop of the PI, double left click the file _idealcash-qt_ and if all went well your wallet should now be restored and syncing. 
+
+![wallet success](https://i.imgur.com/BEHq46i.jpg)
