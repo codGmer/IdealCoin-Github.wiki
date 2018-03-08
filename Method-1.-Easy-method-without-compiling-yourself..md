@@ -72,10 +72,10 @@ Left click on the green button on the website called: _Wallet Config File Downlo
 ![Right click wallet.dat, then copy to and left press the usb stick.](https://i.gyazo.com/419071c2e37d6b011cf7edb675621dc8.gif)
 
 18. Go back to the Raspberry, insert the usb stick, find the usb stick on the left, left click the usb stick.
+![Usb](https://i.imgur.com/Sqzu3m8.jpg)
 
 18.5 Now right click the _wallet.dat_, left click _Copy_, go back to the folder called _.idealcash_, Right mouse click in the white area and left click _Paste_.
 ![Go to the .idealcash folder and paste the wallet.dat](https://i.imgur.com/ANOpInx.jpg)
-
 
 19. Go back to the _Downloads folder_, right click _idealcash-qt_ and click _copy_.
 ![Go back to the **Download** folder, right click idealcash-qt and click copy.](https://i.imgur.com/l15JOzD.jpg)
