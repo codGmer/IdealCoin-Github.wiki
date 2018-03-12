@@ -1,4 +1,4 @@
-# Welcome to the IdealCoin-Github wiki! Edited by codGmer with easy instructions.
+# Welcome to the IdealCoin-Github wiki! Edited by codGmer (a.k.a Nick) with easy instructions.
 
 These are the GUI version guides, hook a monitor or tv to the Raspberry PI alongside a mouse and keyboard.
 For people that want to build an IdealCoin wallet themselves on a Raspberry PI or download the wallet and restore the wallet.dat.
