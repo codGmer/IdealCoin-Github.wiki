@@ -23,14 +23,6 @@ Be sure to update the software, this can take a while:
 
 ### Then:
 
-`mkdir idealcashwallet`
-
-### Then:
-
-`cd idealcashwallet`
-
-### Then:
-
 `git clone https://github.com/codGmer/IdealCoin-Github`
 
 ### Then:
@@ -47,6 +39,6 @@ Be sure to update the software, this can take a while:
 
 ## Then run the compile command, this can take a couple of hours:
 
-`sudo qmake && sudo make`
+`sudo qmake -j4 && sudo make -j4`
 
 ## If all went correct you should now have a wallet in the **"IdealCoin-Github"** folder called idealcash-qt.
